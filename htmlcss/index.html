@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nguyễn Văn A</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Portfolio</div>
+            <nav>
+                <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+                <ul id="menu">
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#products">Sản phẩm</a></li>
+                    <li><a href="#skills">Kỹ năng</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Chào mừng đến với Portfolio của tôi</h1>
+        <p>Web Developer & Designer - Tạo ra những trải nghiệm web tuyệt vời</p>
+        <button class="cta-button">Khám phá ngay</button>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about">
+            <h2>Giới thiệu về tôi</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="./nghiem.png"
+                        alt="Profile">
+                </div>
+                <div class="about-text">
+                    <p>Xin chào! Tôi là một Web Developer đam mê với việc tạo ra những trang web đẹp mắt và chức năng
+                        tốt. Với hơn 5 năm kinh nghiệm trong ngành, tôi chuyên về HTML, CSS, JavaScript và các framework
+                        hiện đại.</p>
+                    <p>Tôi tin rằng thiết kế web không chỉ là về tính thẩm mỹ mà còn là về trải nghiệm người dùng. Mỗi
+                        dự án của tôi đều được tạo ra với sự chú ý tỉ mỉ đến từng chi tiết.</p>
+                    <p>Hãy cùng tôi biến ý tưởng của bạn thành hiện thực!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products">
+            <h2>Sản phẩm nổi bật</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+                            alt="Tai nghe">
+                        <span class="product-badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tai nghe Premium</h3>
+                        <p>Tai nghe chất lượng cao với công nghệ chống ồn chủ động, âm thanh sống động.</p>
+                        <div class="product-price">
+                            <span class="price">1.999.000đ</span>
+                            <span class="old-price">2.499.000đ</span>
+                        </div>
+                        <button class="buy-button">Mua ngay</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop"
+                            alt="Đồng hồ">
+                        <span class="product-badge">Hot</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Đồng hồ thời trang</h3>
+                        <p>Thiết kế sang trọng, tinh tế phù hợp với mọi phong cách. Chống nước 5ATM.</p>
+                        <div class="product-price">
+                            <span class="price">3.499.000đ</span>
+                        </div>
+                        <button class="buy-button">Mua ngay</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop"
+                            alt="Mắt kính">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mắt kính Sunglasses</h3>
+                        <p>Bảo vệ mắt khỏi tia UV, thiết kế hiện đại, khung nhẹ thoải mái cả ngày.</p>
+                        <div class="product-price">
+                            <span class="price">899.000đ</span>
+                        </div>
+                        <button class="buy-button">Mua ngay</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=300&fit=crop"
+                            alt="Giày">
+                        <span class="product-badge">Mới</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Giày Sneaker Sport</h3>
+                        <p>Thiết kế thể thao năng động, đế êm ái, phù hợp tập luyện và dạo phố.</p>
+                        <div class="product-price">
+                            <span class="price">2.299.000đ</span>
+                        </div>
+                        <button class="buy-button">Mua ngay</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop"
+                            alt="Balo">
+                        <span class="product-badge">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Balo Laptop 15.6"</h3>
+                        <p>Thiết kế tiện lợi, nhiều ngăn, chống nước, bảo vệ laptop an toàn.</p>
+                        <div class="product-price">
+                            <span class="price">799.000đ</span>
+                            <span class="old-price">939.000đ</span>
+                        </div>
+                        <button class="buy-button">Mua ngay</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=400&h=300&fit=crop"
+                            alt="Nước hoa">
+                    </div>
+                    <div class="product-info">
+                        <h3>Nước hoa Luxury</h3>
+                        <p>Hương thơm quyến rũ, lưu hương lâu, phù hợp dạ tiệc và công sở.</p>
+                        <div class="product-price">
+                            <span class="price">1.599.000đ</span>
+                        </div>
+                        <button class="buy-button">Mua ngay</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Kỹ năng chuyên môn</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>React</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>Responsive</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>UI/UX</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Về chúng tôi</h3>
+                <p>Chúng tôi cam kết mang đến những sản phẩm chất lượng cao và dịch vụ tốt nhất cho khách hàng.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liên kết nhanh</h3>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#products">Sản phẩm</a></li>
+                    <li><a href="#skills">Kỹ năng</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Liên hệ</h3>
+                <ul>
+                    <li>Email: contact@portfolio.com</li>
+                    <li>Điện thoại: 0123 456 789</li>
+                    <li>Địa chỉ: TP. Hồ Chí Minh, Việt Nam</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('active');
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('menu').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
